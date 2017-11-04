@@ -9,10 +9,14 @@ Es soll sowohl landscape als auch portrait unterstützt werden.
 
 ## Dateinbenennung
 --> /Assets/Sprites
+
 Kleinschreibung
+
 Minus statt Unterstrich
 
 ## Dateiformat
 png
+
 Räume 300x300 px
+
 Hintergrund 2560x1440px
