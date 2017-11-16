@@ -19,4 +19,4 @@ png
 
 Räume 300x300 px
 
-Hintergrund 2560x1440px
+Hintergrund 1440x2560px
